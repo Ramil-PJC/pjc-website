@@ -1,0 +1,141 @@
+/* .about-section {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.about-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-flex {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .about-text {
+    padding-left: 4rem;
+  }
+}
+
+.about-image-wrapper {
+  flex: 1;
+  margin-bottom: 2rem;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #3a3226;
+}
+
+.about-paragraph {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #3a3226;
+}
+
+.about-button {
+  border: 2px solid #3a5a40; 
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.about-button:hover {
+  background-color: #3a5a40;
+  color: white;
+} */
+
+
+.about-section {
+  padding: 5rem 0;
+  background-color: #0d3b25; /* Dark green background */
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.about-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-flex {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .about-text {
+    padding-left: 4rem;
+  }
+}
+
+.about-image-wrapper {
+  flex: 1;
+  margin-bottom: 2rem;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #d4af37; /* Gold */
+}
+
+.about-paragraph {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #f9f7f3; /* Light text for contrast */
+}
+
+.about-button {
+  border: 2px solid #d4af37; /* Gold */
+  color: #d4af37;
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.about-button:hover {
+  background-color: #d4af37;
+  color: #0d3b25; /* Contrast: green text on gold */
+}

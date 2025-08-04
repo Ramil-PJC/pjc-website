@@ -1,0 +1,36 @@
+.betting-section {
+  padding: 5rem 1.5rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.betting-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.betting-description {
+  font-size: 1.125rem;
+  margin-bottom: 2.5rem;
+}
+
+.betting-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.betting-button {
+  background-color: #14532d;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 9999px;
+  transition: background-color 0.3s ease;
+}
+
+.betting-button:hover {
+  background-color: #d4af37;
+}

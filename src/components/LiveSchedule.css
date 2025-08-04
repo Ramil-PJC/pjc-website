@@ -1,0 +1,81 @@
+ .schedule-section {
+  padding: 5rem 0;
+  background-color: #ffffff;
+}
+
+.schedule-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.schedule-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: #3a3226;
+}
+
+.schedule-grid {
+  display: grid;
+  gap: 2.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .schedule-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.race-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.race-card:hover {
+  transform: translateY(-10px);
+}
+
+.race-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #3a3226;
+}
+
+.race-date {
+  color: #3a5a40;
+  margin-bottom: 1rem;
+}
+
+.race-time {
+  font-weight: bold;
+  color: #3a5a40;
+}
+
+.schedule-button-wrapper {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.schedule-button {
+  background-color: #3a5a40;
+  color: white;
+  font-weight: bold;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.schedule-button:hover {
+  background-color: #d4af37; 
+} 
+

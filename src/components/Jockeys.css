@@ -1,0 +1,97 @@
+/* src/components/Jockeys.css
+.jockeys-section {
+  padding: 5rem 1.5rem;
+  background-color: #f3f4f6; 
+  text-align: center;
+}
+
+.jockeys-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+}
+
+.jockeys-description {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.search-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  width: 250px;
+}
+
+.search-button {
+  background-color: #14532d; 
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #d4af37; 
+} */
+
+
+.jockeys-section {
+  padding: 5rem 1.5rem;
+  background-color: #0d3b25; /* deep green */
+  text-align: center;
+  color: #f5f5f5;
+}
+
+.jockeys-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+  color: #d4af37; /* gold */
+}
+
+.jockeys-description {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  color: #e0e0e0;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.search-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  width: 250px;
+  background-color: #fff;
+  color: #333;
+}
+
+.search-button {
+  background-color: #d4af37; /* gold */
+  color: #14532d; /* green text */
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #f0c849;
+  color: #0d3b25;
+}
