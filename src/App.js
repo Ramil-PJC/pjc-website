@@ -9,6 +9,9 @@ import BettingInfo from './components/BettingInfo';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+
 function App() {
   return (
     <>

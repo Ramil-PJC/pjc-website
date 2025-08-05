@@ -35,9 +35,10 @@
 } */
 
 
+
 .navbar {
-  background-color: #0d3b25; /* Dark green background */
-  color: #d4af37;            /* Gold font color */
+  background-color: #ffffff;
+  color: #d4af37;
   padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
@@ -46,10 +47,56 @@
   font-family: 'Poppins', sans-serif;
 }
 
-.navbar-logo {
-  font-size: 1.5rem;
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* space between logo and text box */
+}
+
+.logo-img {
+  /* height: 45px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer; */
+
+        height: 75px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+
+
+}
+
+.logo-img:hover {
+  /* transform: scale(1.1) rotate(5deg);
+  filter: brightness(1.2); */
+
+    transform: scale(1.2);
+
+
+  /* animation: bounce 0.4s ease; */
+
+
+
+}
+
+/* @keyframes bounce {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); }
+  100% { transform: scale(1); } 
+}*/
+
+
+
+.navbar-title-box {
+  background-color: #0d3b25;
+  border: 2px solid #d4af37;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+}
+
+.navbar-title {
+  font-size: 1.2rem;
   font-weight: bold;
-  color: #d4af37; /* Ensure logo is also gold */
+  color: #d4af37;
 }
 
 .navbar-links {
@@ -62,12 +109,16 @@
 }
 
 .navbar-links li a {
-  color: #d4af37; /* Gold color for links */
+  border: 2px solid #d4af37;
+  color: #d4af37;
+  font-weight: bold;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  background-color: #0d3b25;
+  transition: all 0.3s ease;
   text-decoration: none;
-  font-weight: 500;
-  transition: color 0.3s ease;
 }
 
 .navbar-links li a:hover {
-  color: #ffffff; /* White on hover for contrast */
+  color: #ffffff;
 }
