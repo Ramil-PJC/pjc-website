@@ -1,0 +1,55 @@
+/* HorseBettingForm.css */
+.betting-form-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  background-color: #0d3b25;
+  border: 2px solid #d4af37;
+  border-radius: 1rem;
+  color: #d4af37;
+  font-family: 'Poppins', sans-serif;
+}
+
+.betting-form-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.betting-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.betting-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.betting-form select,
+.betting-form input {
+  padding: 0.5rem;
+  border: 2px solid #d4af37;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  background-color: white;
+  color: black;
+}
+
+.betting-form button {
+  padding: 0.75rem;
+  font-weight: bold;
+  font-size: 1rem;
+  background-color: #d4af37;
+  color: #0d3b25;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.betting-form button:hover {
+  background-color: #b38f2e;
+}

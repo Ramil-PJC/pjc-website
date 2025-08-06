@@ -1,0 +1,65 @@
+/* HorseOdds.css */
+.horse-odds {
+  padding: 3rem 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.horse-odds-title {
+  font-size: 2rem;
+  color: #0d3b25;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.horse-odds-card {
+  border: 2px solid #d4af37;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.race-time {
+  color: #3a5a40;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.horse-odds-bookmaker {
+  margin-top: 1rem;
+}
+
+.horse-odds-bookmaker strong {
+  color: #d4af37;
+  font-size: 1.1rem;
+}
+
+.horse-odds-list {
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.horse-odds-outcome {
+  display: flex;
+  justify-content: space-between;
+  background-color: #0d3b25;
+  color: #d4af37;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  transition: transform 0.2s ease;
+}
+
+.horse-odds-outcome:hover {
+  transform: scale(1.03);
+  background-color: #14532d;
+  color: white;
+}
+
+.odds-price {
+  font-weight: bold;
+}
