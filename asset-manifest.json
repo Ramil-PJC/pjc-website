@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/pjc-react-app/static/css/main.db9ce94d.css",
+    "main.js": "/pjc-react-app/static/js/main.648cfebf.js",
+    "static/media/PJC_Logo.jpg": "/pjc-react-app/static/media/PJC_Logo.c9c7b48fc69f3b6253eb.jpg",
+    "static/media/3.jpg": "/pjc-react-app/static/media/3.bc5f68bda1068bd65cdf.jpg",
+    "static/media/1.jpg": "/pjc-react-app/static/media/1.fbd628806316ada0d190.jpg",
+    "static/media/2.jpg": "/pjc-react-app/static/media/2.f8fa44de73dfe17239c3.jpg",
+    "static/media/slick.svg": "/pjc-react-app/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/pjc-react-app/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/pjc-react-app/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/pjc-react-app/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/pjc-react-app/index.html",
+    "main.db9ce94d.css.map": "/pjc-react-app/static/css/main.db9ce94d.css.map",
+    "main.648cfebf.js.map": "/pjc-react-app/static/js/main.648cfebf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db9ce94d.css",
+    "static/js/main.648cfebf.js"
+  ]
+}
